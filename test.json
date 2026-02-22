@@ -1,0 +1,52 @@
+{
+  "numTotalTestSuites": 2,
+  "numPassedTestSuites": 2,
+  "numFailedTestSuites": 0,
+  "numPendingTestSuites": 0,
+  "numTotalTests": 2,
+  "numPassedTests": 1,
+  "numFailedTests": 1,
+  "numPendingTests": 0,
+  "numTodoTests": 0,
+  "startTime": 1771738153876,
+  "success": false,
+  "testResults": [
+    {
+      "assertionResults": [
+        {
+          "ancestorTitles": [
+            "",
+            "MainContent"
+          ],
+          "fullName": " MainContent should render a button",
+          "status": "failed",
+          "title": "should render a button",
+          "duration": 26,
+          "failureMessages": [
+            "\u001b[2mexpect(\u001b[22m\u001b[31melement\u001b[39m\u001b[2m).not.toBeInTheDocument()\u001b[22m\n\n\u001b[31mexpected document not to contain element, found <button>\n  Show\n   Help\n</button> instead\u001b[39m"
+          ],
+          "location": {
+            "line": 19,
+            "column": 66
+          }
+        },
+        {
+          "ancestorTitles": [
+            "",
+            "MainContent"
+          ],
+          "fullName": " MainContent should show the help area after clicking the button",
+          "status": "passed",
+          "title": "should show the help area after clicking the button",
+          "duration": 22,
+          "failureMessages": []
+        }
+      ],
+      "startTime": 1771738154978,
+      "endTime": 1771738155026,
+      "status": "failed",
+      "message": "",
+      "name": "/Users/hung/Learning/Github Actions/execution-flow/src/components/MainContent.test.jsx"
+    }
+  ]
+}
